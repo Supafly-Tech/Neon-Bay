@@ -1,6 +1,6 @@
 # Skyline models in the 3D viewer: design
 
-Status: waiting for approval. Nothing is built or tested yet.
+Status: approved. Nothing is built or tested yet.
 
 ## Why
 Show the two Skyline R34 models in Neon Bay's 3D Viewer, so Exterior, Interior
