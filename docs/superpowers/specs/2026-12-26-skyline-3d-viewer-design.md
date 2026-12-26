@@ -38,8 +38,9 @@ and Engine each show something real instead of placeholder shapes.
 - If there is no engine file, Engine shows the car's engine parts. If there is
   no car file, keep today's placeholder.
 
-## Calls made for the owner (change if wrong)
-- The row uses 2001 to match the app, although the model is labeled 1999.
+## Decided by the owner
+- The car is a 2001, so the Airtable row uses 2001. The model's own label says
+  1999; that does not affect matching.
 
 ## Order of work
 1. Convert both models and check colors, part names, direction and file size.
