@@ -1,6 +1,6 @@
 # Skyline models in the 3D viewer: design
 
-Status: approved. Nothing is built or tested yet.
+Status: built in Lovable (commit f6e1f95). Not yet checked on screen; upload pending.
 
 ## Why
 Show the two Skyline R34 models in Neon Bay's 3D Viewer, so Exterior, Interior
